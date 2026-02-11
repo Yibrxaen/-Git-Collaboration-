@@ -1,0 +1,87 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #fce4ec, #e1bee7, #bbdefb);
+  color: #444;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+}
+
+/* Header */
+#header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background: #ffffffaa;
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  margin-top: 20px;
+}
+
+#header nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #8e24aa;
+  font-weight: bold;
+}
+
+/* Hero */
+#hero {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero-content h1 {
+  font-size: 40px;
+  color: #ab47bc;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background: #90caf9;
+  color: white;
+  cursor: pointer;
+}
+
+/* Content */
+#content {
+  padding: 40px;
+  background: #ffffffcc;
+  border-radius: 20px;
+  margin: 20px 0;
+}
+
+.card-container {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  flex: 1;
+  padding: 20px;
+  background: #f8bbd0;
+  border-radius: 15px;
+  text-align: center;
+}
+
+/* Sidebar */
+#sidebar {
+  padding: 20px;
+  background: #e1bee7;
+  border-radius: 20px;
+}
+
+/* Footer */
+#footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 20px;
+  background: #bbdefb;
+  border-radius: 20px;
+}
